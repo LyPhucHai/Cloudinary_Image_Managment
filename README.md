@@ -1,3 +1,5 @@
+# Link video demo: https://youtu.be/aPPeluKjtDQ?si=TEFYmxD15cHqDs7N
+
 # Cloudinary Media Lab
 
 Demo tích hợp **Cloudinary** vào một microservice **Spring Boot**, gồm 3 nội dung:
